@@ -13,6 +13,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      # Must match OpenCV 4.4.0 in the sysroot submodule.
+      - dependency-name: "gocv.io/x/gocv"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
