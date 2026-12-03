@@ -18,7 +18,7 @@ jobs:
           submodules: 'true'
       - run: git fetch --prune --unshallow
       - name: setup dependencies
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
       - name: release dry run
         run: make release-dry-run
       - name: setup release environment
